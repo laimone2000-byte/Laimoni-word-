@@ -1,0 +1,6 @@
+{
+  "name": "فَهم — القارئ الذكي للترجمة الفورية",
+  "description": "تطبيق ويب للهاتف والحاسوب يبقي النص بلغته الأصلية ويترجم فقط الكلمة أو الجملة التي تضغط عليها بدقة عالية حسب السياق باستخدام الذكاء الاصطناعي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

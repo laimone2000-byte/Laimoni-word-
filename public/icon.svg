@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="112" fill="#0F4C5C"/>
+  <!-- Minimalist open book & focused highlight mark representing Fahm (comprehension) -->
+  <path d="M128 168 C168 156, 214 162, 248 186 L248 348 C214 326, 168 320, 128 332 Z" fill="none" stroke="#F8FAFC" stroke-width="24" stroke-linejoin="round"/>
+  <path d="M384 168 C344 156, 298 162, 264 186 L264 348 C298 326, 344 320, 384 332 Z" fill="none" stroke="#F8FAFC" stroke-width="24" stroke-linejoin="round"/>
+  <!-- Highlighted word stroke on left page -->
+  <line x1="164" y1="224" x2="216" y2="232" stroke="#67E8F9" stroke-width="18" stroke-linecap="round"/>
+  <line x1="164" y1="268" x2="206" y2="274" stroke="#F8FAFC" stroke-width="14" stroke-linecap="round" opacity="0.65"/>
+  <!-- Subtle translated lines on right page -->
+  <line x1="296" y1="232" x2="348" y2="224" stroke="#F8FAFC" stroke-width="14" stroke-linecap="round" opacity="0.85"/>
+  <line x1="306" y1="274" x2="348" y2="268" stroke="#F8FAFC" stroke-width="14" stroke-linecap="round" opacity="0.5"/>
+</svg>
