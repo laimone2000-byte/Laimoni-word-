@@ -1,6 +1,6 @@
 # فَهم — القارئ الذكي للترجمة الفورية
 
-**Live App URL:** https://ais-pre-44tfk3gcwqegmn3gh5p5gt-521757613633.europe-west1.run.app
+**Live App URL:** https://amine-2008.ai.studio
 
 A fast, responsive web & installable PWA reader for **mobile and desktop** that keeps texts in their original language (English, French, and more) and translates **only the word, phrase, or sentence you tap** with high contextual accuracy.
 
