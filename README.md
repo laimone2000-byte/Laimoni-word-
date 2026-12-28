@@ -1,8 +1,8 @@
-# فَهم — القارئ الذكي للترجمة الفورية
+# TapWord — Smart Tap-to-Translate Reader
 
 **Live App URL:** https://amine-2008.ai.studio
 
-A fast, responsive web & installable PWA reader for **mobile and desktop** that keeps texts in their original language (English, French, and more) and translates **only the word, phrase, or sentence you tap** with high contextual accuracy.
+A fast, responsive web & installable PWA reader for **mobile and desktop** that keeps texts in their original language (English, French, and more) and translates **only the word, phrase, or sentence you tap** with high contextual accuracy. *(بالعربية: اقرأ النصوص بلغتها الأصلية واضغط على أي كلمة أو جملة فقط لترجمتها فوراً بدقة عالية).*
 
 ## Features
 
