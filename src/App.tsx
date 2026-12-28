@@ -373,7 +373,7 @@ export default function App() {
             onClick={() => setActiveTab('reader')}
             className="text-xl font-bold tracking-tight text-accent whitespace-nowrap shrink-0 cursor-pointer"
           >
-            فَهم
+            TapWord
           </button>
 
           <nav className="hidden lg:flex items-center gap-7" aria-label="التنقل الرئيسي">

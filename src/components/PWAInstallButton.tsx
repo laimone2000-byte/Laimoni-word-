@@ -50,7 +50,7 @@ export const PWAInstallButton: React.FC = () => {
           >
             <div className="flex items-center justify-between gap-4">
               <div>
-                <h3 className="text-base font-semibold">تثبيت فَهم على جهازك</h3>
+                <h3 className="text-base font-semibold">تثبيت TapWord على جهازك</h3>
                 <p className="text-xs text-muted mt-0.5">
                   يعمل كتطبيق مستقل بنافذة خاصة وأيقونة على الشاشة الرئيسية.
                 </p>
@@ -147,7 +147,7 @@ export const PWAInstallButton: React.FC = () => {
                   </li>
                   <li className="flex items-start gap-2.5">
                     <span className="font-semibold text-[var(--app-fg)] tabular-nums">2.</span>
-                    <span>اضغط على أيقونة التثبيت داخل شريط العنوان أعلى اليمين/اليسار (أو من القائمة: <strong className="text-[var(--app-fg)]">تثبيت فَهم</strong>) ليظهر كتطبيق مستقل على سطح المكتب.</span>
+                    <span>اضغط على أيقونة التثبيت داخل شريط العنوان أعلى اليمين/اليسار (أو من القائمة: <strong className="text-[var(--app-fg)]">تثبيت TapWord</strong>) ليظهر كتطبيق مستقل على سطح المكتب.</span>
                   </li>
                 </ol>
               )}

@@ -15,8 +15,8 @@ export default defineConfig(() => {
         includeAssets: ['icon.svg', 'apple-touch-icon.png', 'pwa-192x192.png', 'pwa-512x512.png', 'pwa-maskable-512x512.png'],
         manifest: {
           id: '/',
-          name: 'فَهم — القارئ الذكي للترجمة الفورية',
-          short_name: 'فَهم',
+          name: 'TapWord — Smart Tap-to-Translate Reader',
+          short_name: 'TapWord',
           description: 'اقرأ النصوص بلغتها الأصلية واضغط على أي كلمة أو جملة فقط لترجمتها فوراً بدقة عالية عبر الذكاء الاصطناعي.',
           theme_color: '#0F4C5C',
           background_color: '#F7F8FA',
